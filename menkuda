@@ -1,69 +1,29 @@
 
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz, https://warningfm.github.io/x1/epg/guide.xml.gz, https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml, https://www.open-epg.com/files/indonesia1.xml, https://www.open-epg.com/files/indonesia2.xml, https://www.open-epg.com/files/indonesia3.xml, https://www.open-epg.com/files/indonesia4.xml, https://www.open-epg.com/files/indonesia5.xml, https://www.open-epg.com/files/indonesia6.xml, https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml, https://raw.githubusercontent.com/karepech/livetv/refs/heads/main/epg-sports.xml, https://raw.githubusercontent.com/karepech/newera/refs/heads/main/epg.xml, https://raw.githubusercontent.com/karepech/Epgku/refs/heads/main/epg_wib_sports.xml, https://raw.githubusercontent.com/kemalsyabaniadama/test-epg/main/guide.xml, https://tinyurl.com/DrewLive002-epg" refresh="3600"
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, 
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz, 
+https://warningfm.github.io/x1/epg/guide.xml.gz, 
+https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml, 
+https://www.open-epg.com/files/indonesia1.xml, 
+https://www.open-epg.com/files/indonesia2.xml, 
+https://www.open-epg.com/files/indonesia3.xml, 
+https://www.open-epg.com/files/indonesia4.xml, 
+https://www.open-epg.com/files/indonesia5.xml, 
+https://www.open-epg.com/files/indonesia6.xml, 
+https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml, 
+https://raw.githubusercontent.com/karepech/livetv/refs/heads/main/epg-sports.xml, 
+https://raw.githubusercontent.com/karepech/newera/refs/heads/main/epg.xml, 
+https://raw.githubusercontent.com/karepech/Epgku/refs/heads/main/epg_wib_sports.xml, 
+https://raw.githubusercontent.com/kemalsyabaniadama/test-epg/main/guide.xml, 
+https://tinyurl.com/DrewLive002-epg" refresh="3600"
 #EXTM3U billed-msg="KHUSUS PELANGGAN TV NUSA NET"
 
 ########################################################################
-
-#EXTINF:-1 type="playlist",live_on_2025
-#https://raw.githubusercontent.com/MayToko/Kopi/main/live_on_2025
-
-#EXTINF:-1 type="playlist",MAYTOKO2
-#https://raw.githubusercontent.com/MayToko/sport_m3u/main/MAYTOKO2.m3u8
-
-#EXTINF:-1 type="playlist",new2025
-#https://raw.githubusercontent.com/MayToko/Kopi/main/new2025
-
-#EXTINF:-1 type="playlist",Test
-#https://raw.githubusercontent.com/MayToko/Adult/main/Test
-
-
-
-
-
-#EXTINF:-1 type="playlist",shareext
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/shareext.m3u
-
-#EXTINF:-1 type="playlist",dw.m3u8
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/dw.m3u8
-
-#EXTINF:-1 type="playlist",pelem.m3u8
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/pelem.m3u8
-
-#EXTINF:-1 type="playlist",playlist.m3u8
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/playlist.m3u8
-
-#EXTINF:-1 type="playlist",OdOX09.m3u
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/pl/OdOX09.m3u
-
-#EXTINF:-1 type="playlist",playlist25.m3u
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/pl/playlist25.m3u
-
-#EXTINF:-1 type="playlist",rezaiptv.m3u
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/pl/rezaiptv.m3u
-
-#EXTINF:-1 type="playlist",shareext.m3u
-#https://raw.githubusercontent.com/anomnim/anomnim.github.io/main/pl/shareext.m3u
-
-
-
-
 
 #EXTINF:-1 type="playlist",Files
 #https://raw.githubusercontent.com/Rezaprtmalw/IPTV-Playlist/main/Files
 
 #EXTINF:-1 type="playlist",rezaiptv.m3u
 #https://raw.githubusercontent.com/Rezaprtmalw/IPTV-Playlist/main/rezaiptv.m3u
-
-
-
-
-
-#EXTINF:-1 type="playlist",jeje
-#https://raw.githubusercontent.com/hendroagung2904/JejeVISION/main/JejeVISION.m3u
-
-
-
-
 
 #EXTINF:-1 type="playlist",iptv
 #https://raw.githubusercontent.com/mimipipi22/lalajo/main/iptv
@@ -135,12 +95,8 @@
 
 
 
-
-
 #EXTINF:-1 type="playlist",Neo045
 #https://raw.githubusercontent.com/Neo045/Extra/main/Fifa_Live_Shihab.m3u
-
-
 
 
 
@@ -293,3 +249,7 @@ https://raw.githubusercontent.com/Danu1688/DSTBTV/main/Movies_Musiqku.m3u
 https://raw.githubusercontent.com/Danu1688/DSTBTV/refs/heads/main/IndoTV_Abidun.m3u
 
 ########################################################################
+
+
+#EXTINF:-1 type="playlist",jsnew.m3u
+https://drive.google.com/u/0/uc?id=1-2Z0duYwHPclZC7KkiR7qlEiQiiPYPd6&export=download
