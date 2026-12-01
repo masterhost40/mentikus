@@ -36,7 +36,7 @@ https://tinyurl.com/DrewLive002-epg" refresh="3600"
 #https://raw.githubusercontent.com/shareext-reborn/Shareext-LokalHiburan.m3u/main/Shareext@LokalHiburan.m3u
 
 #EXTINF:-1 type="playlist",Shareext@playlist
-#https://raw.githubusercontent.com/shareext-reborn/Shareext-UpdateFilesSports.m3u/main/Shareext@playlist
+https://raw.githubusercontent.com/shareext-reborn/Shareext-UpdateFilesSports.m3u/main/Shareext@playlist
 
 
 #EXTINF:-1 type="playlist",Dropbeaterz-TV
